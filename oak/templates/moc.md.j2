@@ -1,0 +1,45 @@
+---
+tags: [MOC, auto-generated]
+date: {{ date }}
+fermentation_id: "{{ fermentation_id }}"
+---
+
+# MOC: {{ topic_name }}
+
+> {{ topic_definition }}
+
+## 核心节点
+{% for node in core_nodes %}
+- [[{{ node.title }}]]{% if node.description %} — {{ node.description }}{% endif %}
+{% endfor %}
+
+{% if related_nodes %}
+## 关联节点
+{% for node in related_nodes %}
+- [[{{ node.title }}]]{% if node.description %} — {{ node.description }}{% endif %}
+{% endfor %}
+{% endif %}
+
+{% if relations %}
+## 关联发现
+{% for rel in relations %}
+- [[{{ rel.doc_a_title }}]] ↔ [[{{ rel.doc_b_title }}]]: {{ rel.reason }}
+{% endfor %}
+{% endif %}
+
+{% if orphans %}
+## 待发酵（孤立节点）
+{% for orphan in orphans %}
+- [[{{ orphan }}]]（仅出现 1 次，等待更多关联）
+{% endfor %}
+{% endif %}
+
+{% if action_items %}
+## 行动项
+{% for item in action_items %}
+- [ ] {{ item }}
+{% endfor %}
+{% endif %}
+
+---
+*本 MOC 由 OAK Fermentation Engine 自动生成，可人工修订。*

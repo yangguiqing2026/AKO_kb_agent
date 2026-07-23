@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0",
+  "queue": [
+    {
+      "commit": "unknown",
+      "branch": "unknown",
+      "remotes": [
+        "origin",
+        "gitee"
+      ],
+      "timestamp": "2026-07-21T10:12:58.732Z",
+      "retry_count": 13,
+      "status": "failed",
+      "last_error": "Exceeded max retry count (12)",
+      "fix_applied": []
+    }
+  ]
+}

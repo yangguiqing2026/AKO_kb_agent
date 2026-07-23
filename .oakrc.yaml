@@ -1,0 +1,45 @@
+# OAK Agent 用户配置
+oak:
+  version: "0.1.0"
+  vault_path: "D:/AKOBUILD"
+
+ingestion:
+  monitor_paths:
+    - "C:/Users/Yangyuehao/Documents"
+    - "C:/Users/Yangyuehao/Downloads"
+    - "D:/BaiduSyncdisk"
+  file_extensions: [".md", ".pdf", ".docx", ".pptx"]
+  inbox_ttl_days: 7
+
+digestion:
+  embedding_model: "bge-m3"
+  chunk_size: 512
+  chunk_overlap: 50
+  llm_endpoint: "http://localhost:11434"
+  llm_model: "qwen2.5:7b"
+  fallback_llm:
+    provider: "minimax"
+    model: "abab6.5s-chat"
+    api_key: "sk-api-iqOrsc6S5-oJaPLMn1VuLWc1QW-G3FMhFCHvrj-RO_zW4OiRgO2lfNbxMqBHaW2NjFl5KLSAn7N9qroERRGo9kynDy3ybtr479JsDka4htwoa2uDlL-egNE"
+    base_url: "https://api.minimax.chat/v1"
+
+fermentation:
+  daily_schedule: "0 2 * * *"
+  weekly_schedule: "0 4 * * 0"
+  similarity_threshold: 0.72
+  min_cluster_size: 3
+  auto_link: true
+
+vault:
+  tag_taxonomy: [type, domain, status, priority, source]
+  template_engine: "jinja2"
+  daily_note_format: "YYYY-MM-DD"
+
+logging:
+  level: "INFO"
+  retention: "30 days"
+
+hub:
+  enabled: true
+  chroma_root: "E:/数据库_同步百度云盘/BaiduSyncdisk/AKO_Hub/chroma_db"
+  collection: "ako_taoli_general_arch"

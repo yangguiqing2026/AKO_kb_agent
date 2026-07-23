@@ -1,0 +1,51 @@
+---
+title: "{{ title }}"
+id: "{{ doc_id }}"
+date: {{ date }}
+tags:
+{% for tag in tags %}
+  - {{ tag }}
+{% endfor %}
+meeting_date: "{{ meeting_date }}"
+attendees:
+{% for attendee in attendees %}
+  - "{{ attendee }}"
+{% endfor %}
+---
+
+# {{ title }}
+
+> 会议日期：{{ meeting_date }}
+> 参会人员：{{ attendees | join(", ") }}
+
+## 会议摘要
+
+{{ summary }}
+
+## 讨论要点
+
+{{ content }}
+
+{% if decisions %}
+## 决策项
+{% for decision in decisions %}
+- **{{ decision }}**
+{% endfor %}
+{% endif %}
+
+{% if action_items %}
+## 行动项
+{% for item in action_items %}
+- [ ] {{ item }}
+{% endfor %}
+{% endif %}
+
+{% if outgoing_links %}
+## 相关链接
+{% for link in outgoing_links %}
+- [[{{ link }}]]
+{% endfor %}
+{% endif %}
+
+---
+*会议纪要由 OAK Agent 自动整理*

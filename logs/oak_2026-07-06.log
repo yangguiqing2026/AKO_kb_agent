@@ -1,0 +1,27 @@
+2026-07-06 16:31:37 | WARNING  | oak.vector.embedder:_load_flag_model:93 | flag_embedding_not_found, falling back to Ollama
+2026-07-06 16:31:37 | INFO     | oak.vector.chroma_store:__init__:35 | chroma_store_initialized
+2026-07-06 16:31:37 | INFO     | oak.core.pipeline:scan_and_process:120 | pipeline_scan_start
+2026-07-06 16:31:50 | WARNING  | oak.core.pipeline:_scan_files:189 | scan_path_not_found
+2026-07-06 16:31:50 | INFO     | oak.core.pipeline:scan_and_process:127 | pipeline_scan_complete
+2026-07-06 16:31:50 | INFO     | oak.core.pipeline:scan_and_process:135 | pipeline_processing
+2026-07-06 16:31:50 | INFO     | oak.core.ingestion:ingest_file:64 | ingestion_start
+2026-07-06 16:31:51 | DEBUG    | oak.utils.file_utils:atomic_write:33 | atomic_write_success
+2026-07-06 16:31:51 | INFO     | oak.core.ingestion:ingest_file:134 | ingestion_success
+2026-07-06 16:31:51 | INFO     | oak.core.digestion:digest:53 | digestion_start
+2026-07-06 16:31:51 | WARNING  | oak.llm.router:generate:74 | llm_ollama_failed_trying_minimax
+2026-07-06 16:31:56 | INFO     | oak.llm.router:generate:84 | llm_minimax_fallback_success
+2026-07-06 16:31:56 | DEBUG    | oak.core.digestion:_extract_summary_and_entities:166 | summary_extracted
+2026-07-06 16:31:56 | WARNING  | oak.llm.router:generate:74 | llm_ollama_failed_trying_minimax
+2026-07-06 16:32:00 | INFO     | oak.llm.router:generate:84 | llm_minimax_fallback_success
+2026-07-06 16:48:49 | ERROR    | oak.core.digestion:digest:122 | digestion_failed
+2026-07-06 16:48:49 | WARNING  | oak.core.pipeline:scan_and_process:139 | pipeline_file_error
+2026-07-06 16:49:24 | INFO     | oak.core.pipeline:scan_and_process:135 | pipeline_processing
+2026-07-06 16:49:24 | INFO     | oak.core.ingestion:ingest_file:64 | ingestion_start
+2026-07-06 16:49:24 | DEBUG    | oak.utils.file_utils:atomic_write:33 | atomic_write_success
+2026-07-06 16:49:24 | INFO     | oak.core.ingestion:ingest_file:134 | ingestion_success
+2026-07-06 16:49:24 | INFO     | oak.core.digestion:digest:53 | digestion_start
+2026-07-06 16:49:25 | WARNING  | oak.llm.router:generate:74 | llm_ollama_failed_trying_minimax
+2026-07-06 16:49:30 | INFO     | oak.llm.router:generate:84 | llm_minimax_fallback_success
+2026-07-06 16:49:30 | DEBUG    | oak.core.digestion:_extract_summary_and_entities:166 | summary_extracted
+2026-07-06 16:49:30 | WARNING  | oak.llm.router:generate:74 | llm_ollama_failed_trying_minimax
+2026-07-06 16:49:34 | INFO     | oak.llm.router:generate:84 | llm_minimax_fallback_success

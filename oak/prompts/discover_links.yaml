@@ -1,0 +1,38 @@
+name: discover_links
+system: |
+  你是一位知识策展人。你的任务是发现两篇文档之间"非显而易见的关联"。
+  不要只找字面相似，要寻找概念桥接、方法迁移、互补视角。
+
+  temperature: 0.4
+  max_tokens: 384
+user: |
+  请分析以下两篇文档，判断是否存在值得建立的关联：
+
+  === 文档 A ===
+  标题：{doc_a_title}
+  摘要：{doc_a_summary}
+  实体：{doc_a_entities}
+
+  === 文档 B ===
+  标题：{doc_b_title}
+  摘要：{doc_b_summary}
+  实体：{doc_b_entities}
+
+  分析维度：
+  1. 直接关联：是否有共同实体、相同主题？
+  2. 方法迁移：A 的方法能否应用于 B 的问题？
+  3. 概念桥接：是否存在一个中间概念连接两者？
+  4. 互补视角：两者是否从不同角度看待同一现象？
+
+  输出格式（严格 JSON）：
+  {{{{
+    "should_link": true,
+    "link_type": "direct",
+    "confidence": 0.85,
+    "reason": "具体说明为什么应该关联...",
+    "suggested_link_text": "用于双向链接的文本"
+  }}}}
+
+  如果 should_link 为 false，reason 说明为什么不关联。
+temperature: 0.4
+max_tokens: 384

@@ -1,0 +1,33 @@
+---
+title: "{{ title }}"
+id: "{{ doc_id }}"
+date: {{ date }}
+tags:
+{% for tag in tags %}
+  - {{ tag }}
+{% endfor %}
+source: "{{ source_type }}"
+---
+
+# {{ title }}
+
+> {{ summary }}
+
+{{ content }}
+
+{% if entities %}
+## 关键实体
+{% for entity in entities %}
+- {{ entity }}
+{% endfor %}
+{% endif %}
+
+{% if outgoing_links %}
+## 相关链接
+{% for link in outgoing_links %}
+- [[{{ link }}]]
+{% endfor %}
+{% endif %}
+
+---
+{% for tag in type_tags %}#{{ tag }} {% endfor %}
